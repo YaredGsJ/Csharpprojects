@@ -1,3 +1,7 @@
+###### Group Members 
+##### 1. Yared Gebreslassie Haftu ID: UUR00479/16
+##### 2. Duoth Chiok Guek ID: UU92225R
+
 # Window Programming Pre-Mid-Mock-Questions
 
 ## Introduction
